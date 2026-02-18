@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.LoginRunner" time="90.58" tests="18" errors="10" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project\target\test-classes;C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project\target\classes;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\ABC\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\ABC\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\ABC\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ABC\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\ABC\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\ABC\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\ABC\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\ABC\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-junit\7.34.2\cucumber-junit-7.34.2.jar;C:\Users\ABC\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\ABC\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-core\7.34.2\cucumber-core-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-gherkin\7.34.2\cucumber-gherkin-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.2\cucumber-gherkin-messages-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\messages-ndjson\0.3.0\messages-ndjson-0.3.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\ABC\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\datatable\7.34.2\datatable-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-plugin\7.34.2\cucumber-plugin-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\docstring\7.34.2\docstring-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\ABC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite\1.10.1\junit-platform-suite-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.1\junit-platform-suite-api-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.1\junit-platform-suite-engine-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.1\junit-platform-suite-commons-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.1\junit-platform-launcher-1.10.1.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-21.0.9.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\ABC\AppData\Local\Temp\surefire105410267059053946\surefirebooter-20260217211337063_3.jar C:\Users\ABC\AppData\Local\Temp\surefire105410267059053946 2026-02-17T21-13-35_769-jvmRun1 surefire-20260217211337063_1tmp surefire_0-20260217211337063_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="runner.LoginRunner"/>
+    <property name="surefire.test.class.path" value="C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project\target\test-classes;C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project\target\classes;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\ABC\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\ABC\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\ABC\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ABC\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\ABC\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\ABC\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\ABC\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\ABC\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\ABC\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\ABC\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-junit\7.34.2\cucumber-junit-7.34.2.jar;C:\Users\ABC\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\ABC\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-core\7.34.2\cucumber-core-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-gherkin\7.34.2\cucumber-gherkin-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.2\cucumber-gherkin-messages-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\messages-ndjson\0.3.0\messages-ndjson-0.3.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\ABC\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\datatable\7.34.2\datatable-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-plugin\7.34.2\cucumber-plugin-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\docstring\7.34.2\docstring-7.34.2.jar;C:\Users\ABC\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\ABC\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\ABC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite\1.10.1\junit-platform-suite-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.1\junit-platform-suite-api-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.1\junit-platform-suite-engine-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.1\junit-platform-suite-commons-1.10.1.jar;C:\Users\ABC\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.1\junit-platform-launcher-1.10.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ABC"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-21.0.9.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\ABC\AppData\Local\Temp\surefire105410267059053946\surefirebooter-20260217211337063_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="Ravinder"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="skipTests" value="false"/>
+    <property name="java.vendor.version" value="Microsoft-12574459"/>
+    <property name="localRepository" value="C:\Users\ABC\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\ABC\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\ABC\eclipse-workspace\Selenium\Cucumber_Project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-21.0.9.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/ABC/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/ABC/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\Program Files\Microsoft\jdk-21.0.9.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Java\jre1.8.0_471\bin;C:\Program Files\nodejs\;C:\Users\ABC\Downloads\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Users\ABC\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ABC\AppData\Local\Microsoft\WinGet\Packages\GitHub.Copilot_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\ABC\AppData\Roaming\npm;C:\Users\ABC\Downloads\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;;C:\Users\ABC\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Verify all fields are present" classname="Verify the login functionality" time="0.05">
+    <error message="Duplicate step definitions in StepDefinitions.LoginStepDefinitions.navigate_to_login_page() and StepDefinitions.LoginStepDefinitions.navigate_to_login_page()" type="io.cucumber.core.runner.DuplicateStepDefinitionException"><![CDATA[io.cucumber.core.runner.DuplicateStepDefinitionException: Duplicate step definitions in StepDefinitions.LoginStepDefinitions.navigate_to_login_page() and StepDefinitions.LoginStepDefinitions.navigate_to_login_page()
+	at io.cucumber.core.runner.CachingGlue.lambda$prepareGlue$3(CachingGlue.java:313)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at io.cucumber.core.runner.CachingGlue.prepareGlue(CachingGlue.java:307)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:71)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+  </testcase>
+  <testcase name="unsuccessful login with valid email and invalid password" classname="Verify the login functionality" time="6.484">
+    <error message="The step &apos;enter valid email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter valid email in email input field&quot;)&#10;public void enter_valid_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;enter invalid password in password input field&quot;)&#10;public void enter_invalid_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter valid email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter valid email in email input field")
+public void enter_valid_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter invalid password in password input field")
+public void enter_invalid_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag2
+&amp#27;[1mScenario:&amp#27;[22m unsuccessful login with valid email and invalid password &amp#27;[90m# classpath:feature/Login.feature:14&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                              &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter valid email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22menter invalid password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                    &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                               &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:13:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="unsuccessful login with invalid email and valid password" classname="Verify the login functionality" time="2.631">
+    <error message="The step &apos;enter invalid email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter invalid email in email input field&quot;)&#10;public void enter_invalid_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;enter valid password in password input field&quot;)&#10;public void enter_valid_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter invalid email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter invalid email in email input field")
+public void enter_invalid_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter valid password in password input field")
+public void enter_valid_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag3
+&amp#27;[1mScenario:&amp#27;[22m unsuccessful login with invalid email and valid password &amp#27;[90m# classpath:feature/Login.feature:23&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                              &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter invalid email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22menter valid password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                    &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                               &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:13:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="unsuccessful login with invalid email and invalid password" classname="Verify the login functionality" time="2.059">
+    <error message="The step &apos;enter invalid email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter invalid email in email input field&quot;)&#10;public void enter_invalid_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;enter invalid password in password input field&quot;)&#10;public void enter_invalid_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter invalid email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter invalid email in email input field")
+public void enter_invalid_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter invalid password in password input field")
+public void enter_invalid_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag6
+&amp#27;[1mScenario:&amp#27;[22m unsuccessful login with invalid email and invalid password &amp#27;[90m# classpath:feature/Login.feature:31&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter invalid email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22menter invalid password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                      &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                 &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:13:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify the error message pop up for incorrect credentials" classname="Verify the login functionality" time="1.951">
+    <error message="The step &apos;enter incorrect email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter incorrect email in email input field&quot;)&#10;public void enter_incorrect_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;enter incorrect password in password input field&quot;)&#10;public void enter_incorrect_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter incorrect email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter incorrect email in email input field")
+public void enter_incorrect_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter incorrect password in password input field")
+public void enter_incorrect_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag7
+&amp#27;[1mScenario:&amp#27;[22m Verify the error message pop up for incorrect credentials &amp#27;[90m# classpath:feature/Login.feature:39&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                               &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter incorrect email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22menter incorrect password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                     &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:13:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify unsuccessful login on empty email and empty password field" classname="Verify the login functionality" time="33.313">
+    <system-out><![CDATA[
+@tag @tag8
+&amp#27;[1mScenario:&amp#27;[22m Verify unsuccessful login on empty email and empty password field &amp#27;[90m# classpath:feature/Login.feature:47&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                       &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                             &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                        &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:13:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify the error message appears when both field are left blank" classname="Verify the login functionality" time="32.958">
+    <system-out><![CDATA[
+@tag @tag7
+&amp#27;[1mScenario:&amp#27;[22m Verify the error message appears when both field are left blank &amp#27;[90m# classpath:feature/Login.feature:54&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                     &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                           &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                      &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:14:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify unsuccessful login on empty email  and valid password field" classname="Verify the login functionality" time="2.028">
+    <error message="The step &apos;enter correct password in password input field&apos; is undefined.&#10;You can implement this step using the snippet(s) below:&#10;&#10;@When(&quot;enter correct password in password input field&quot;)&#10;public void enter_correct_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter correct password in password input field' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("enter correct password in password input field")
+public void enter_correct_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag8
+&amp#27;[1mScenario:&amp#27;[22m Verify unsuccessful login on empty email  and valid password field &amp#27;[90m# classpath:feature/Login.feature:60&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                        &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter correct password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                              &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                         &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:14:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify unsuccessful login on valid email and empty password field" classname="Verify the login functionality" time="2.057">
+    <error message="The step &apos;enter correct email in email input field&apos; is undefined.&#10;You can implement this step using the snippet(s) below:&#10;&#10;@When(&quot;enter correct email in email input field&quot;)&#10;public void enter_correct_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter correct email in email input field' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("enter correct email in email input field")
+public void enter_correct_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag9
+&amp#27;[1mScenario:&amp#27;[22m Verify unsuccessful login on valid email and empty password field &amp#27;[90m# classpath:feature/Login.feature:67&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                       &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter correct email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                                             &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                        &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:15:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="validate correct message appears in error message" classname="Verify the login functionality" time="2.175">
+    <error message="The step &apos;enter incorrect email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter incorrect email in email input field&quot;)&#10;public void enter_incorrect_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;enter incorrect password in password input field&quot;)&#10;public void enter_incorrect_password_in_password_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter incorrect email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter incorrect email in email input field")
+public void enter_incorrect_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter incorrect password in password input field")
+public void enter_incorrect_password_in_password_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag10
+&amp#27;[1mScenario:&amp#27;[22m validate correct message appears in error message &amp#27;[90m# classpath:feature/Login.feature:74&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                       &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter incorrect email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22menter incorrect password in password input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the login button&amp#27;[39m                             &amp#27;[90m# StepDefinitions.LoginStepDefinitions.click_the_login_button()&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message &amp#27;[1m""&amp#27;[22m should pop up&amp#27;[39m                     &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_specific_should_pop_up(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:15:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="check &quot;Forgot Password&quot; link successfully redirect to Password Recovery page" classname="Verify the login functionality" time="2.247">
+    <error message="The step &apos;click the &quot;Forgot Password&quot; link&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;click the {string} link&quot;)&#10;public void click_the_link(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} page should open&quot;)&#10;public void page_should_open(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'click the "Forgot Password" link' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("click the {string} link")
+public void click_the_link(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} page should open")
+public void page_should_open(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag11
+&amp#27;[1mScenario:&amp#27;[22m check "Forgot Password" link successfully redirect to Password Recovery page &amp#27;[90m# classpath:feature/Login.feature:82&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                                  &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22mclick the "Forgot Password" link&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22m"Password Recovery" page should open&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:15:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify error message  when incorrect email is entered on Password Recovery page" classname="Verify the login functionality" time="2.098">
+    <error message="The step &apos;enter incorrect email in email input field&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;enter incorrect email in email input field&quot;)&#10;public void enter_incorrect_email_in_email_input_field() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;click the recovery button&quot;)&#10;public void click_the_recovery_button() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'enter incorrect email in email input field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("enter incorrect email in email input field")
+public void enter_incorrect_email_in_email_input_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("click the recovery button")
+public void click_the_recovery_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:71)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@tag @tag12
+&amp#27;[1mScenario:&amp#27;[22m Verify error message  when incorrect email is entered on Password Recovery page &amp#27;[90m# classpath:feature/Login.feature:88&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mmust navigate to login page&amp#27;[39m                                                     &amp#27;[90m# StepDefinitions.LoginStepDefinitions.navigate_to_login_page()&amp#27;[39m
+  &amp#27;[33m■&amp#27;[39m &amp#27;[33m&amp#27;[1mWhen &amp#27;[22menter incorrect email in email input field&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mclick the recovery button&amp#27;[39m
+  &amp#27;[36m↷&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22merror message should pop up&amp#27;[39m                                                      &amp#27;[90m# StepDefinitions.LoginStepDefinitions.error_message_should_pop_up()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Feb 17, 2026 9:15:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 145, returning the closest version; found: 143; Please update to a Selenium version that supports CDP version 145
+]]></system-err>
+  </testcase>
+  <testcase name="Verify error message pop up when email field is left blank on Password Recovery page" classname="Verify the login functionality" time="0.002">
+    <system-out><![CDATA[
+@tag @tag13
+&amp#27;[1mScenario:&amp#27;[22m Verify error message pop up when email field is left blank on Password Recovery page &amp#27;[90m# classpath:feature/Login.feature:95&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="/verify password recovery email is delivered successfully to registered email" classname="Verify the login functionality" time="0.001">
+    <system-out><![CDATA[
+@tag @tag14
+&amp#27;[1mScenario:&amp#27;[22m /verify password recovery email is delivered successfully to registered email &amp#27;[90m# classpath:feature/Login.feature:98&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Scenario" classname="Verify the login functionality" time="0.001">
+    <system-out><![CDATA[
+@tag @tag15
+&amp#27;[1mScenario:&amp#27;[22m  &amp#27;[90m# classpath:feature/Login.feature:101&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify successful password recovery" classname="Verify the login functionality" time="0.003">
+    <system-out><![CDATA[
+@tag @tag16
+&amp#27;[1mScenario:&amp#27;[22m Verify successful password recovery &amp#27;[90m# classpath:feature/Login.feature:104&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify system denies access when using deprecated credentials after successful password reset" classname="Verify the login functionality" time="0.002">
+    <system-out><![CDATA[
+@tag @tag17
+&amp#27;[1mScenario:&amp#27;[22m Verify system denies access when using deprecated credentials after successful password reset &amp#27;[90m# classpath:feature/Login.feature:107&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="successful login with valid email and valid password" classname="Verify the login functionality" time="0.002">
+    <system-out><![CDATA[
+@tag @tag18
+&amp#27;[1mScenario:&amp#27;[22m successful login with valid email and valid password &amp#27;[90m# classpath:feature/Login.feature:110&amp#27;[39m
+]]></system-out>
+  </testcase>
+</testsuite>
